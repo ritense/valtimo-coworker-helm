@@ -1,0 +1,14 @@
+apiVersion: v2
+name: valtimo-coworker
+description: A Helm chart for Valtimo Coworker Service - AI-powered assistant for Valtimo
+type: application
+version: 0.1.0
+appVersion: "0.0.1-SNAPSHOT"
+keywords:
+  - valtimo
+  - coworker
+  - ai
+  - langchain4j
+  - spring-boot
+maintainers:
+  - name: Valtimo
