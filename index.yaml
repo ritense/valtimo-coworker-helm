@@ -1,0 +1,23 @@
+apiVersion: v1
+entries:
+  valtimo-coworker:
+  - apiVersion: v2
+    appVersion: 0.0.1-SNAPSHOT
+    created: "2026-03-15T17:20:43.934905+01:00"
+    description: A Helm chart for Valtimo Coworker Service - AI-powered assistant
+      for Valtimo
+    digest: 84a903a4191a95744e27fe18e867d192212f4ace1a85e1e9b5b8b8cf8a9199a4
+    keywords:
+    - valtimo
+    - coworker
+    - ai
+    - langchain4j
+    - spring-boot
+    maintainers:
+    - name: Valtimo
+    name: valtimo-coworker
+    type: application
+    urls:
+    - https://ritense.github.io/valtimo-coworker-helm/valtimo-coworker-0.4.0.tgz
+    version: 0.4.0
+generated: "2026-03-15T17:20:43.930912+01:00"
